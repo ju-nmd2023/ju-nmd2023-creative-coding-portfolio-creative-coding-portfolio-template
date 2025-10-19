@@ -1,7 +1,64 @@
 [
   {
-    "file": "experiments/example.js",
-    "name": "Name of your experiment",
-    "description": "Explains the what and the why. What is the main idea? What is the purpose? Describes the coding process and implementation choices and gives a high level system overview."
+    "file": "experiments/schotter.js",
+    "name": "Gravel (Schotter)",
+    "description": "Order slowly dissolves into chaos. The distortion increases exponentially from top to bottom, showing algorithmic entropy."
   }
+  ,
+   {
+    "file": "experiments/circle.js",
+    "name": "circles",
+    "description": "Order slowly dissolves into chaos. The distortion increases exponentially from top to bottom, showing algorithmic entropy."
+  }
+  ,
+
+  {
+    "file": "experiments/circlemove.js",
+    "name": "Circle Grow Lines",
+    "description": "Here we can see rectangles form a circle, while they grow and shrink in size."
+  }
+  ,
+
+    {
+    "file": "experiments/circlestar.js",
+    "name": "Circle Star Lines",
+    "description": "Here we can see rectangles form a circle, while they grow and shrink in size and blink like stars on the sky."
+  }
+  ,
+
+  {
+    "file": "experiments/schotter-color.js",
+    "name": "Chroma Entropy (Schotter)",
+    "description": "This piece illustrates algorithmic decay where random color and exponential distortion dissolve geometric order into a vibrant chaos.."
+  },
+  {
+    "file": "experiments/Schotter-loops.js",
+    "name": "Chromatic Shiver (Schotter)",
+    "description": "Algorithmic chaos flickers uncontrollably as randomness resets sixty times every second, dissolving geometric form."
+  },
+  {
+    "file": "experiments/Flow Field.js",
+    "name": "Subliminal Current",
+    "description": "Invisible Perlin noise generates an evolving vector field. Thousands of particles trace the subtle, ethereal currents, visualizing digital wind."
+  },
+  {
+    "file": "experiments/Flow_field_color.js",
+    "name": "Spectrum Flow",
+    "description": "Perlin noise generates an organic vector field. Particle direction controls hue, creating a slowly swirling and evolving spectrum.."
+  }
+,
+  {
+    "file": "experiments/Flow_red_field.js",
+    "name": "NaVectorial Flow Mapme",
+    "description": "Perlin noise generates a vector grid. Particles track this moving field, visualizing digital energy through structure and motion."
+  },
+   {
+    "file": "experiments/tune.js",
+    "name": "The Swarm Conductor",
+    "description": "Sparkling stardust trails behind the pointer. Each touch produces a deep, sharp chord, creating a terrifying echo as if you were unaware of space.."
+  }
+
+
+
+
 ]
